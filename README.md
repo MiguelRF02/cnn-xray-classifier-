@@ -54,12 +54,7 @@ cnn-xray-classifier/
 
 ## Usage
 
-1. Clone the repository and install dependencies:
-   ```bash
-   git clone https://github.com/<MiguelRF02>/cnn-xray-classifier.git
-   cd cnn-xray-classifier
-   pip install -r requirements.txt
-   ```
+1. Clone the repository and install dependencies
 2. Download the `Normal` and `Effusion` images from NIH ChestX-ray14 and place them under `data/normal/` and `data/effusion/` (or update the paths at the top of the notebook to point to your own location).
 3. Open and run `notebook/PEC2_Eng.ipynb` in Jupyter or Colab.
 
